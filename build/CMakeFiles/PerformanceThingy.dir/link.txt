@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/PerformanceThingy.dir/link.d CMakeFiles/PerformanceThingy.dir/src/main.cpp.o CMakeFiles/PerformanceThingy.dir/src/App.cpp.o CMakeFiles/PerformanceThingy.dir/src/SystemInfo.cpp.o -o PerformanceThingy  /usr/lib/x86_64-linux-gnu/libSDL2.so

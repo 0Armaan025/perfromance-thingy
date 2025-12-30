@@ -1,0 +1,3 @@
+/home/armaan025/Desktop/ARMAAN/Coding/projects/sdl2/performance_thingy/build/CMakeFiles/PerformanceThingy.dir
+/home/armaan025/Desktop/ARMAAN/Coding/projects/sdl2/performance_thingy/build/CMakeFiles/edit_cache.dir
+/home/armaan025/Desktop/ARMAAN/Coding/projects/sdl2/performance_thingy/build/CMakeFiles/rebuild_cache.dir

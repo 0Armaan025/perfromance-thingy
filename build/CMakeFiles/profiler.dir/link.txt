@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/profiler.dir/link.d CMakeFiles/profiler.dir/src/main.cpp.o CMakeFiles/profiler.dir/src/App.cpp.o -o profiler  /usr/lib/x86_64-linux-gnu/libSDL2.so
